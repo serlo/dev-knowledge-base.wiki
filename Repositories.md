@@ -18,9 +18,11 @@
   * Protected branch: `development`
     * require pull request reviews before merging
     * require status checks to pass before merging
+    * require branches to be up to date before merging
   * Protected branch: `master`
     * require status checks to pass before merging
     * restrict who can push to matching branches
+    * require branches to be up to date before merging
 
 ### Changelog
 
