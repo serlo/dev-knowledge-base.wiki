@@ -40,3 +40,22 @@ Repositories should follow [GitFlow](https://nvie.com/posts/a-successful-git-bra
 
 Repositories should [keep a CHANGELOG.md](https://keepachangelog.com/en/1.0.0/). The changelog on `development` should list the unreleased changes that get tagged with release number and date on release.
 
+## Setup Org-Level Projects
+
+The [org-level projects](https://github.com/orgs/serlo-org/projects) have 4 columns which should be setup with automation using the following options:
+* Column `Priority list`:
+  * Preset: To-Do 
+  * Issues: Newly added, Reopened
+  * Pull Requests: -
+* Column `In progress`:
+  * Preset: In progress
+  * Issues: -
+  * Pull Requests: -
+* Column `In code review`:
+  * Preset: In progress
+  * Issues: -
+  * Pull Requests: Newly added, Reopened
+* Column `Done`
+  * Preset: Done
+  * Issues: Closed
+  * Pull Requests: Merged, Closed with unmerged commits
