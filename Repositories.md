@@ -14,14 +14,9 @@
   * Give relevant orga teams "read" permission (resp. create a new one if there is no suitable existing one)
   * If needed, give individuals "admin" permission
 * Branches
-  * Default branch: `development`
-  * Protected branch: `development`
+  * Protected branch: `master`
     * require pull request reviews before merging
     * require status checks to pass before merging
-    * require branches to be up to date before merging
-  * Protected branch: `master`
-    * require status checks to pass before merging
-    * restrict who can push to matching branches
     * require branches to be up to date before merging
 
 ### Changelog
@@ -30,11 +25,9 @@
 
 ## Branches
 
-Repositories should follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), i.e.
-* have a `master` branch representing the current production release
-* have a `development` branch reflecting a state with the latest delivered development changes for the next release and should be deployable in principle (e.g. CI status checks succeed)
-* branches for new features or fixes branch off from `development` and get merged into `development` via pull requests when they are finished (e.g. CI status checks succeed, positive pull request review)
-* on release, `development` basically gets merged into `master` (including a tagged release commit, e.g. containg the updated changelog and new version)
+* `master` branch should be in a deployable state all the time (e.g. CI status checks succeed)
+* (Pre-)releases should be tagged
+* Branches for new features or fixes branch off from `master` and get merged into `master` via pull requests when they are finished (e.g. CI status checks succeed, positive pull request review)
 
 ## Changelog
 
