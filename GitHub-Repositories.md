@@ -7,8 +7,9 @@
   * Restrict editing to users in teams with push access only
   * Enable issues
   * Disable projects (if needed, use [org-level projects](https://github.com/orgs/serlo-org/projects) instead)
-  * Enable vulnerability alerts
+  * Enable security alerts
   * Only allow merge commits
+  * Automatically delete head branches
 * Collaborators & teams
   * Give relevant dev teams "write" permission (resp. create a new one if there is no suitable existing one)
   * Give relevant orga teams "read" permission (resp. create a new one if there is no suitable existing one)
@@ -31,7 +32,7 @@
 
 ## Changelog
 
-Repositories should [keep a CHANGELOG.md](https://keepachangelog.com/en/1.0.0/). The changelog on `development` should list the unreleased changes that get tagged with release number and date on release.
+If applicable, consider [keeping a CHANGELOG.md](https://keepachangelog.com/en/1.0.0/). The changelog on `master` should list the unreleased changes that get tagged with release number and date on release.
 
 ## Setup Org-Level Projects
 
