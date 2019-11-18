@@ -3,6 +3,8 @@
 - [Best Practices](#best-practices)
   - [Volume Mounts](#volume-mounts)
 - [Troubleshooting](#troubleshooting)
+  - [My pod can't find another (internal or external) service](#my-pod-cant-find-another-internal-or-external-service)
+  - [I applied a different configuration / Kubernetes secret but my pod still uses the old value](#i-applied-a-different-configuration--kubernetes-secret-but-my-pod-still-uses-the-old-value)
 
 ## Best Practices
 
